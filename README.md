@@ -12,149 +12,58 @@ Hi there 👋 My name is Emmalex
 ![Profile Views](https://komarev.com/ghpvc/?username=Abiodun1Omoogun&color=blue&style=flat-square)
 
 
-## Market Data Pipeline & Backtesting Engine
+### Software Engineer | Backend & Systems | Financial Technology
 
-A Python-based quantitative research system for cryptocurrency markets, combining historical market data ingestion, point-in-time asset selection, systematic strategy evaluation, risk analysis and automated research reporting.
+I build software across financial services, trading systems, digital assets, and blockchain infrastructure, with a focus on scalable backend systems, concurrency, reliability, and performance.
 
-The system is designed to evaluate trading hypotheses using reproducible research workflows, out-of-sample validation and explicit risk constraints rather than relying on historical returns alone.
+### 🛠️ What I Work With
 
-Project Overview
+- 💻 Languages: C++, Java, Rust, Python, JavaScript, TypeScript
+- ⚙️ Backend & Systems: Spring Boot, REST APIs, Microservices, Multithreading, Concurrency
+- 🔄 Distributed Systems: Apache Kafka, Event-Driven Architecture, Caching
+- 🌐 Networking: TCP/IP, POSIX Sockets, Client-Server Architecture
+- 🗄️ Databases: PostgreSQL, MySQL, MongoDB
+- 📈 Financial Technology: Trading Systems, Financial Transactions, Payment Infrastructure, Digital Assets
+- ⛓️ Blockchain: Solana, Rust, Smart Contracts, DAO Infrastructure
+- ☁️ Infrastructure: Docker, AWS, GitHub Actions, CI/CD
 
-The research pipeline integrates market and fundamental data across cryptocurrency assets, evaluates systematic trading strategies and produces scheduled research briefings.
+---
 
-Research coverage
+### 🌍 Experience Across Finance & Technology
 
-* 7 years of historical daily market data.
-* 33 market assets sourced from Coin Metrics.
-* Fundamental data covering approximately 150 tokens from DefiLlama, CoinMarketCap and Tokenomist.
-* 38 trading strategies evaluated.
-* 3 strategies passed the project’s out-of-sample evaluation criteria.
+I've worked on software spanning trading platforms, financial transaction systems, digital assets, and blockchain infrastructure.
 
-System Architecture
+At SAMO DAO, I engineered frontend and backend components for a cloud-hosted trading terminal and league dashboard, supporting 3 trading leagues, 20 trading pairs per week, and $1M+ in cumulative trading volume.
 
-External Data Sources
-    |
-    v
-Data Ingestion
-    |
-    v
-Data Normalisation & Validation
-    |
-    v
-Point-in-Time Asset Universe
-    |
-    v
-Feature & Signal Generation
-    |
-    v
-Strategy Evaluation
-    |
-    v
-Walk-Forward Backtesting
-    |
-    v
-Risk Analysis & Position Sizing
-    |
-    v
-Strategy Selection
-    |
-    v
-Automated Research Reports
+At WAGMI DAO, I architected and deployed a digital asset launchpad and portfolio management platform, building real-time application services handling 10,000+ daily requests with 99.9% availability.
 
-1. Market Data Ingestion
+My current projects focus on event-driven financial systems, distributed architecture, systems programming, and concurrent applications.
 
-The pipeline collects historical market data and fundamental metrics from multiple sources.
+---
 
-Data source	Research purpose
-Coin Metrics	Historical market data
-DefiLlama	DeFi fundamentals and protocol metrics
-CoinMarketCap	Asset and market information
-Tokenomist	Token supply and unlock information
+### 🚀 Featured Projects
 
-The ingestion workflow consolidates data into a consistent research dataset for downstream strategy evaluation.
+#### Real-Time Event-Driven Financial Transaction Microservice
 
-2. Point-in-Time Asset Universe
+Java • Spring Boot • Apache Kafka • Spring Data JPA • PostgreSQL
 
-The research universe incorporates historical and delisted assets rather than relying exclusively on currently listed tokens.
+Event-driven financial transaction service implementing transaction processing, atomic account balance updates, REST APIs, and automated integration testing.
 
-This helps reduce survivorship bias, where a backtest can appear more profitable because unsuccessful or delisted assets have disappeared from the dataset.
+#### Multi-Threaded Distributed LRU Cache Server
 
-Historical availability is also considered when constructing the research universe to reduce look-ahead bias.
+C++ • POSIX Sockets • Multithreading • Concurrency
 
-3. Strategy Evaluation & Backtesting
+Multithreaded in-memory key-value cache supporting concurrent TCP connections, custom network protocols, O(1) LRU eviction, and thread-safe shared state.
 
-The backtesting engine evaluates systematic trading strategies using:
+---
 
-* Walk-forward validation.
-* Transaction-cost modelling.
-* Risk-based position sizing.
-* Historical signal evaluation.
-* Out-of-sample performance assessment.
+### 🔭 Currently Exploring
 
-A total of 38 strategies were evaluated. Three passed the out-of-sample selection criteria and were retained for further research.
+Distributed Systems • Systems Programming • Financial Infrastructure • Trading Technology • Backend Engineering
 
-The objective is to assess whether a strategy remains robust outside the data used to develop or select it.
+---
 
-4. Risk Management
+### 🤝 Connect With Me
 
-The research configuration uses a paper-trading framework with:
+[LinkedIn](https://linkedin.com/in/emmanuel-omoogun)
 
-Parameter	Configuration
-Initial research capital	$10,000
-Risk per position	1%
-Holding period	2–10 days
-Trading universe	Top 20 eligible assets, including BTC and ETH
-Strategy direction	Long-only spot
-Small-cap assets	Below $100M market capitalisation; research-only
-
-Position sizing is based on defined risk constraints rather than allocating an equal amount of capital to every signal.
-
-Monte Carlo analysis is also included in the strategy evaluation process to examine the sensitivity of outcomes to different sequences of returns.
-
-5. Automated Research Workflows
-
-Claude-powered research workflows support scheduled daily and weekly analysis.
-
-Daily workflow
-
-* Screen candidate tokens using predefined eligibility criteria.
-* Apply rule-based rejection filters.
-* Shortlist up to 20 candidates for further analysis.
-* Run data-quality checks.
-* Produce a morning research briefing.
-
-Weekly workflow
-
-* Review retained strategy performance.
-* Monitor performance deterioration and potential strategy decay.
-* Summarise research findings.
-* Produce a weekly performance briefing.
-
-The workflow maintains a persistent research log containing run history, strategy status and performance observations.
-
-6. Strategy Selection
-
-The strategy evaluation process uses a multi-factor scoring framework, incorporating performance, risk and robustness considerations.
-
-The research framework includes a 25-point evaluation scorecard and Monte Carlo analysis.
-
-Strategies are not retained solely because of strong historical returns. Out-of-sample performance and risk characteristics are considered before selection.
-
-7. Reproducibility & Engineering
-
-The project is organised around repeatable data ingestion, configurable research parameters and separate stages for data validation, strategy evaluation, risk analysis and reporting.
-
-The repository is intended to make the research process auditable, allowing individual stages and strategy assumptions to be inspected independently.
-
-Technology
-
-* Python
-* pandas
-* REST APIs
-* Claude agents
-* Quantitative research and backtesting
-* Statistical and risk analysis
-
-Disclaimer
-
-This repository documents a quantitative research and paper-trading system. Historical backtest performance does not guarantee future results. The project is not presented as a live investment service or a guarantee of trading profitability.
