@@ -9,10 +9,10 @@
 Hi there 👋 My name is Emmalex
 =================================
 
-![Profile Views](https://komarev.com/ghpvc/?username=Abiodun1Omoogun&color=blue&style=flat-Market 
+![Profile Views](https://komarev.com/ghpvc/?username=Abiodun1Omoogun&color=blue&style=flat-square)
 
 
-## Data Pipeline & Backtesting Engine
+## Market Data Pipeline & Backtesting Engine
 
 A Python-based quantitative research system for cryptocurrency markets, combining historical market data ingestion, point-in-time asset selection, systematic strategy evaluation, risk analysis and automated research reporting.
 
